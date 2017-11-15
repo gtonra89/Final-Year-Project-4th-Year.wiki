@@ -1,0 +1,8 @@
+# _**Introduction**_
+
+The rise of machine learning is a hot topic in industry at the moment it is used commercially in data analytics , Data mining and data visualization. As our fourth year as software development students we decided to look into this as we have a lot of interest in this area. In this section we have the introduction and a description on the project. 
+We did look into a lot of different ideas in what to study or develop we don't really have one particular subject on what to get our stats from. The idea is to pull stats from a particular database or api and send it onto a dashboard embedded in a web application. The goal is to have multiple visualization on the dashboard and to have a choice in what way you want to see the data. 
+The customer should be able to log on and be registered on a database once there have a username and password to log in anytime they need. When logged on they should see a multiple data entry boxes. Also an empty dashboard where it should display multiple charts when the specific data is inputted into the web application. 
+When the data is uploaded and showed on the visualization dashboard that search and result should be saved onto a database. When that is saved there should be a trend section where you can see that specific data that you have searched in a trend chart. 
+
+The end result of this application should be a nice and easy on the eye web application. It should be quick in response to gather data and easy to navigate through the menus and be minimal in design so you can see the results instantly. The way we will approach this project will be described in the  Objectives below with the specific functionality detailed below .
